@@ -29,8 +29,8 @@ jobs:
           <html lang="en"><head><meta charset="utf-8">
           <title>Dreaming Saints blog</title>
           <link rel="canonical" href="https://blog.dreamingsaints.com/">
-          <meta http-equiv="refresh" content="0; url=https://blog.dreamingsaints.com/">
           <script>location.replace("https://blog.dreamingsaints.com" + location.pathname.replace(/^\/blog(?=\/|$)/, "") + location.search + location.hash);</script>
+          <noscript><meta http-equiv="refresh" content="0; url=https://blog.dreamingsaints.com/"></noscript>
           </head><body><p>The blog has moved to <a href="https://blog.dreamingsaints.com/">blog.dreamingsaints.com</a>.</p></body></html>
           EOF
           cp site/index.html site/404.html
